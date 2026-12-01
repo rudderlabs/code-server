@@ -7,6 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Example:
 
+## [1.20.7](https://github.com/rudderlabs/code-server/compare/v1.20.6...v1.20.7) (2026-11-19)
+
+
+### Bug Fixes
+
+* **deps:** bump pb-proxy to v0.26.10 ([#247](https://github.com/rudderlabs/code-server/issues/247)) ([e7881eb](https://github.com/rudderlabs/code-server/commit/e7881ebb540d58234150bd1e11f6e210dd8b36b7))
+
+## [1.20.6](https://github.com/rudderlabs/code-server/compare/v1.20.5...v1.20.6) (2026-11-18)
+
+
+### Bug Fixes
+
+* **docker:** install pinned uv in ~/.local/bin for the landrun policy ([#245](https://github.com/rudderlabs/code-server/issues/245)) ([b93b5d9](https://github.com/rudderlabs/code-server/commit/b93b5d93be798091af83302125cedce3660540e2))
+
+## [1.20.5](https://github.com/rudderlabs/code-server/compare/v1.20.4...v1.20.5) (2026-11-18)
+
+
+### Bug Fixes
+
+* **deps:** bump pb-proxy to v0.26.8 ([#243](https://github.com/rudderlabs/code-server/issues/243)) ([94c621c](https://github.com/rudderlabs/code-server/commit/94c621c6eac954e1815524a518b04027fa3f3b6f))
+
+## [1.20.4](https://github.com/rudderlabs/code-server/compare/v1.20.3...v1.20.4) (2026-10-31)
+
+
+### Bug Fixes
+
+* **deps:** bundle Node 22.23.4 in profiles code-server [SEC-782] ([#240](https://github.com/rudderlabs/code-server/issues/240)) ([1ec43f3](https://github.com/rudderlabs/code-server/commit/1ec43f332c0afe6e7551456154d5880825788b0a))
+* **docker:** pin pip, uv and certifi to reject the eMudhra chains ([#239](https://github.com/rudderlabs/code-server/issues/239)) ([40199ee](https://github.com/rudderlabs/code-server/commit/40199ee367864cb55c404d8557ab9ebe34de1e3a))
+
 ## [1.20.3](https://github.com/rudderlabs/code-server/compare/v1.20.2...v1.20.3) (2026-09-16)
 
 
