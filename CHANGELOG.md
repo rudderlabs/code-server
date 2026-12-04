@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Example:
 
+## [1.20.9](https://github.com/rudderlabs/code-server/compare/v1.20.8...v1.20.9) (2026-12-04)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump pb-proxy to v0.26.11 ([#252](https://github.com/rudderlabs/code-server/issues/252)) ([846967b](https://github.com/rudderlabs/code-server/commit/846967b96a13f081f0c1f7ff40d21898fa644ae8))
+
 ## [1.20.8](https://github.com/rudderlabs/code-server/compare/v1.20.7...v1.20.8) (2026-12-03)
 
 
